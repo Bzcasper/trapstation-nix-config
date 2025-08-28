@@ -10,7 +10,6 @@
     btop
     tree
     jq
-    yq-go
     
     # Claude Code CLI development tools
     shellcheck
@@ -22,7 +21,6 @@
     
     # Programming languages  
     go
-    python3
     
     # Development utilities
     gh  # GitHub CLI

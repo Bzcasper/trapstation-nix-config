@@ -1,11 +1,43 @@
+# Nix build results
+result
+result-*
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# OS generated files
 .DS_Store
-result*
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor files
+*.orig
+.vscode/
+.idea/
 .aider*
 !.aider.model*
 
-# Secrets
-modules/services/signal-cli-bot-secrets.nix
+# Local secrets (if any)
+secrets/
+*.secret
+*.key
 hosts/secrets/
+
+# Backup files
+*.backup
+*.bak
+
+# Home Manager generation links
+home-manager-generation-*
+
+# Cache directories
+.cache/
 
 # Vendor directories
 vendor/
